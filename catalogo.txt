@@ -1,0 +1,6 @@
+1;1984;George Orwell;Ficción Política;1949;9.0
+2;Primitive War;Terror;Terror;2017;8.0
+3;Fahrenheit 451;Ray Bradbury;Ficción Política;1953;9.0
+4;Jurassic Park;Michael Crichton;Ciencia Ficción;1990;9.0
+5;Halo: The Fall of Reach;Eric Nylund;Ciencia Ficción;2001;9.5
+6;Pedro Páramo;Juan Rulfo;Novela;1955;8.5
